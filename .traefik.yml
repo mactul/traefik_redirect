@@ -1,0 +1,7 @@
+displayName: "traefik_redirect"
+type: "middleware"
+import: "github.com/mactul/traefik_redirect"
+summary: "Redirect 401 on auth invalid"
+testData:
+  Headers:
+    X-Redirect401: Enabled
